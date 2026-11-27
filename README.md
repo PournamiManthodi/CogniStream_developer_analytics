@@ -183,9 +183,17 @@ The CogniStream dashboard provides an interactive overview of developer activity
 
 ### Dashboard Preview
 
-![CogniStream Dashboard](https://github.com/PournamiManthodi/CogniStream_developer_analytics/blob/main/Cognistream%20Dashboard.pbix)
+The Power BI dashboard provides a visual overview of the project's climate and energy metrics.
 
-*Replace the screenshot path above if your actual dashboard image uses a different filename.*
+**Dashboard screenshot:**
+
+![Dashboard preview](https://github.com/PournamiManthodi/CogniStream_developer_analytics/blob/main/Cognistream%20Dashboard.pbix)
+
+**Power BI report file:** `dashboard/AtmoSync_Dashboard.pbix`
+
+Open the `.pbix` file using Microsoft Power BI Desktop to explore the report.
+
+*Ensure both dashboard files exist at these paths in your repository. Replace the screenshot reference if your image has a different filename.*
 
 ### Dashboard Highlights
 
