@@ -187,7 +187,11 @@ The Power BI dashboard provides a visual overview of the project's climate and e
 
 **Dashboard screenshot:**
 
-![Dashboard preview](https://github.com/PournamiManthodi/CogniStream_developer_analytics/blob/main/Cognistream%20Dashboard.pbix)
+## 📊 CogniStream Power BI Dashboard
+
+<p align="center">
+  <img src="Cognistream_Screenshot%20.png" alt="CogniStream Power BI Dashboard" width="100%">
+</p>
 
 **Power BI report file:** `dashboard/AtmoSync_Dashboard.pbix`
 
