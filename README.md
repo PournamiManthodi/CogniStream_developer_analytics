@@ -183,7 +183,7 @@ The CogniStream dashboard provides an interactive overview of developer activity
 
 ### Dashboard Preview
 
-![CogniStream Dashboard](docs/images/cognistream_dashboard.png)
+![CogniStream Dashboard](https://github.com/PournamiManthodi/CogniStream_developer_analytics/blob/main/Cognistream%20Dashboard.pbix)
 
 *Replace the screenshot path above if your actual dashboard image uses a different filename.*
 
